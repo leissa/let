@@ -23,7 +23,7 @@ using Env                    = fe::SymMap<uint64_t>;
 
 /// Base class for all AST nodes.
 /// @note No destructor, virtual or otherwise: the Arena reclaims every node at once.
-class Node : public fe::RuntimeCast<Node> {
+class Node : public fe::RuntimeCast {
 public:
     Node(Loc loc)
         : loc_(loc) {}
